@@ -30,7 +30,7 @@ Commands without arguments are toggle commands; this means that saying it one ti
 |`pro`         |<#>-<#>  |Shows the Pro records from # to #| hl_kreedz.amxx |
 |`noob` \| `nub`|<#>-<#> |Shows the Noob records from # to #| hl_kreedz.amxx |
 |`ljstats` \| `jumpstats`|      |Shows a menu to toggle displaying stats for different jump types| q_jumpstats.amxx |
-|`lj` \| `lj15` \| `hj` \| `hj15`|         |Show the 15 best Longjump records (distance, prestrafe, sync,...)| q_jumpstats.amxx |
+|`lj` \| `lj15` \| `hj` \| `hj15`|         |Shows the 15 best Longjump/Highjump records (distance, prestrafe, sync,...)| q_jumpstats.amxx |
 |`speed`       |         |Toggles the display of the horizontal speed in the center of the HUD| q_jumpstats.amxx |
 |`prestrafe` \| `preshow` \| `showpre`|    |Toggles the display of prestrafe speed| q_jumpstats.amxx |
 |`rtv` \| `rockthevote`| |Starts a vote for a random map| searchmaps.amxx |
