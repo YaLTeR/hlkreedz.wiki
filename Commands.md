@@ -26,26 +26,26 @@ Commands without arguments are toggle commands; this means that saying it one ti
 |`nv` \| `nightvision`|<0-2>    |off   |Sets the nightvision mode: 0=off, 1=flashlight, 2=global|
 |`slopefix`    |         |on   |Toggles surfbug/slopebug fix. This exists 'cos the fix breaks some slopes|
 |`top`         |         |   |Shows a menu to choose which top's records to show|
-|`pure`        |<#>-<#>  |15   |Shows the Pure records from # to #|
-|`pro`         |<#>-<#>  |15   |Shows the Pro records from # to #|
-|`noob` \| `nub`|<#>-<#> |15   |Shows the Noob records from # to #|
+|`pure`        |<#>-<#>  |1-15   |Shows the Pure records from # to #|
+|`pro`         |<#>-<#>  |1-15   |Shows the Pro records from # to #|
+|`noob` \| `nub`|<#>-<#> |1-15   |Shows the Noob records from # to #|
 |`ljstats` \| `jumpstats`|      |   |Shows a menu to toggle displaying stats for different jump types|
 |`lj` \| `lj15` \| `hj` \| `hj15`|         |   |Shows the 15 best Longjump/Highjump records (distance, prestrafe, sync,...)|
-|`speed`       |         |   |off   |Toggles the display of the horizontal speed in the center of the HUD|
+|`speed`       |         |off   |Toggles the display of the horizontal speed in the center of the HUD|
 |`prestrafe` \| `preshow` \| `showpre`|    |off  |Toggles the display of prestrafe speed|
 |`rtv` \| `rockthevote`| |   |Starts a vote for a random map|
 
 
 The commands below are **say** commands too, but they don't need prepending a symbol to them:
 
-|Command name  |Arguments|Description|Added by plugin|
-|--------------|---------|-----------|---------------|
-|`find` \| `findmaps` \| `maplist` \| `searchmaps` \| `mapsearch` |\<name\> | Shows 20 maps in the HUD containing the provided name| searchmaps.amxx |
-|`listmaps`    |\<name\> <#index> |Shows paginated in the console all the maps containing the provided name starting from the entry number #index| searchmaps.amxx |
-|`listmapsm`   |\<name\> <#index> |Shows in a MOTD window all the maps containing the provided name starting from the entry number #index| searchmaps.amxx |
-|`listcycle`   |\<name\> <#index> |Shows paginated in the console all the maps of the mapcycle containing the provided name starting from the entry number #index| searchmaps.amxx |
-|`listcyclem`  |\<name\> <#index> |Shows in a MOTD window all the maps of the mapcycle containing the provided name starting from the entry number #index| searchmaps.amxx |
-|`currentmap` \| `current map` \| `thismap` \| `this map` \| `map is this`|    |Displays the current map name in chat| searchmaps.amxx |
+|Command name  |Arguments|Default|Description|
+|--------------|---------|-------|-----------|
+|`find` \| `findmaps` \| `maplist` \| `searchmaps` \| `mapsearch` |\<name\> |""  | Shows 20 maps in the HUD containing the provided name|
+|`listmaps`    |\<name\> <#index> |"" 0  |Shows paginated in the console all the maps containing the provided name starting from the entry number #index|
+|`listmapsm`   |\<name\> <#index> |"" 0  |Shows in a MOTD window all the maps containing the provided name starting from the entry number #index|
+|`listcycle`   |\<name\> <#index> |"" 0  |Shows paginated in the console all the maps of the mapcycle containing the provided name starting from the entry number #index|
+|`listcyclem`  |\<name\> <#index> |"" 0  |Shows in a MOTD window all the maps of the mapcycle containing the provided name starting from the entry number #index|
+|`currentmap` \| `current map` \| `thismap` \| `this map` \| `map is this`|   |   |Displays the current map name in chat|
 
 
 ## Server cvars
